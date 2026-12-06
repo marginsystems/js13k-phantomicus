@@ -114,3 +114,7 @@ I love js13k. It's a great challenge and a great community. It can certainly be 
 ## License
 
 MIT
+
+## Open Web Arcade build
+
+`dist/index.html` is the single-file build that Open Web Arcade hosts at https://openwebarcade.com/games/phantomicus (`vite build` without the final ECT zip step). The game is unchanged. Phantomicus is by Cody Ebberson (MIT, see `LICENSE`); upstream is https://github.com/codyebberson/js13k-phantomicus.
